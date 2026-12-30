@@ -1,7 +1,7 @@
 streamlit==1.69.0
 pandas==2.2.3
-numpy==2.4.6
+numpy==2.2.6
 scikit-learn==1.6.1
 xgboost
-joblib==1.6.0
+joblib
 scipy==1.16.3
